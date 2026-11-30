@@ -18,3 +18,4 @@
 - 2026-11-26 · cache the pair list
 - 2026-11-27 · rpc was flaky, swapped endpoint
 - 2026-11-28 · read the pump.fun docs
+- 2026-11-29 · rpc was flaky, swapped endpoint
