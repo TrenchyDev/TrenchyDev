@@ -20,3 +20,4 @@
 - 2026-11-28 · read the pump.fun docs
 - 2026-11-29 · rpc was flaky, swapped endpoint
 - 2026-11-30 · api returned 429, added backoff
+- 2026-12-01 · rpc was flaky, swapped endpoint
